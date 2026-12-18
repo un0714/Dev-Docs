@@ -1,67 +1,173 @@
-![venom](https://capsule-render.vercel.app/api?type=venom&height=300&text=Welcome&fontSize=90&color=0:8871e5,100:b678c4&stroke=b678c4&desc=This%20is%20Sangwoon's%20storage&descSize=30&descAlign=75&descAlignY=80&)
 
-## Table of Contents
-* [Experience](https://github.com/un0714/Dev-Docs/tree/main?tab=readme-ov-file#experience)
-* [Tech Stack](https://github.com/un0714/Dev-Docs/tree/main?tab=readme-ov-file#tech-stack)
-* [Projects](https://github.com/un0714/Dev-Docs/tree/main/Projects#readme)
+![header](https://capsule-render.vercel.app/api?type=venom&height=300&text=Frontend%20Developer&fontSize=65&color=0:8871e5,100:b678c4&stroke=b678c4&desc=UI%20Development%20%7C%20Web%20%7C%20Mobile&descSize=20&descAlign=50&descAlignY=75)
 
-## [Profile](https://github.com/un0714/Dev-Docs/blob/main/Profile.md)
-#### 이상운 | 1995-07-14 <br/>
-> jan5016@naver.com <br/>
-> [Github](https://github.com/un0714) 
+# 👋 About Me
 
-<br/>
+**이상운 | UI Developer & Frontend Developer**
 
-## Experience
-경력 | 기간 | 비고
--- | -- | --
-수원여자대학교 | 2015.02-2017.03 | 모바일미디어과 졸업
-일본 도쿄 워킹홀리데이 | 2019.03-2020.03 
-강남 그린 컴퓨터 아카데미 수료 | 2020.09-2020.12 | UI/UX & 웹 디자인 웹퍼블리셔 프론트엔드 수료 
-더솔트 근무 | 2021.10-2022.04 | 개발팀 팀 소속
-프리아이브 근무 | 2022.12-2023.10 | 프론트앤드 팀 소속
+웹 퍼블리싱 경험을 바탕으로 UI 개발 및 프론트엔드 개발 역량을 확장해 온 개발자입니다.
 
-<br/>
+다양한 산업 분야의 웹사이트, 모바일 서비스 및 관리자 시스템 구축 경험을 보유하고 있으며, 사용자 경험과 유지보수성을 고려한 UI 구현을 지향합니다.
 
-## License
-자격증명 | 취득일 | 시행사
--- | -- | --
-ACA Photoshop | 2020. 12 |  Adobe
-웹디자인기능사 | 2021. 04 | 한국산업인력공단
+React, Next.js, TypeScript 기반의 프론트엔드 개발과 재사용 가능한 컴포넌트 설계에 관심이 있습니다.
 
-<br/>
+- 다양한 산업 분야의 웹/앱 서비스 구축 경험
+- 반응형 웹 및 모바일 UI 구현
+- React / Next.js 기반 프론트엔드 개발
+- TypeScript를 활용한 타입 안정성 확보
+- 공통 컴포넌트 및 재사용 가능한 UI 설계
+- 사용자 중심의 인터랙션 및 UI 구현
 
-## Tech Stack
-Skill | Note
--- | :--
-![HTML5](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white) | 시멘틱 마크업과 웹 표준을 준수하고 주어진 디자인에 맞추어 구조를 짤 수 있으며 웹 접근성에 맞추어 코드 작성이 가능합니다.
-![Sass](https://img.shields.io/badge/Sass-CC6699?style=flat-square&logo=sass&logoColor=white) | 변수, 중첩규칙, mixin 등을 이해하고 활용할 수 있습니다.
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=CSS3&logoColor=white"/> | CSS요소를 활용하여 적응형 웹, 반응형 웹을 구현할 수 있으며 다양한 애니메이션들을 응용할 수 있습니다.
-![Javascript](https://img.shields.io/badge/Javascript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) | jQuery문법과 혼합하여 페이지를 더 동적으로 만들수 있습니다. 또한 자바스크립트를 활용한 탭바, 슬라이드, 팝업, 정규식 표현 등의 항목도 구현할 수 있습니다.
-![jQuery](https://img.shields.io/badge/jQuery-0769AD?style=flat-square&logo=jQuery&logoColor=white) | jQuery 라이브러리를 이용하여 gnb, 탭바, 영상 재생 등에 관한 항목을 구현할 수 있으며, 각종 이벤트를 활용하여 동적으로 화면을 제작할 수 있습니다.
-![Vue.js](https://img.shields.io/badge/vue-4FC08D?style=flat-square&logo=vue.js&logoColor=white) | component 구조를 이해하고 커스텀할 수 있습니다.
-![React](https://img.shields.io/badge/React-53C1DE?style=flat-square&logo=react&logoColor=white) | ES6문법을 숙지하고 있으며, Hooks 및 Component 구조를 이해하고 활용할 수 있습니다.
-![Styled-Components](https://img.shields.io/badge/Styled_Components-DB7C85?style=flat-square&logo=styled-components&logoColor=white) | props 값을 이용한 조건부 스타일링이 가능합니다.
-![Mui](https://img.shields.io/badge/Mui-007FFF.svg?style=flat-square&logo=mui&logoColor=white) | mui에서 제공되는 컴포넌트들을 커스터마이징해서 사용할 수 있습니다.
-![Photoshop](https://img.shields.io/badge/Photoshop-31A8FF.svg?style=flat-square&logo=adobephotoshop&logoColor=black) | 웹디자인 및 간단한 아이콘, 사진 편집 등이 가능합니다.
-![Figma](https://img.shields.io/badge/figma-F24E1E.svg?style=flat-square&logo=figma&logoColor=white) | 툴을 이용하여 작업자간의 소통이 가능합니다.
+📧 **Email:** jan5016@naver.com
 
-<br />
+🔗 **GitHub:** [github.com/un0714](https://github.com/un0714)
 
+---
 
+## 📑 Table of Contents
+
+- [Profile](#-profile)
+- [Experience](#-experience)
+- [Education](#-education)
+- [License](#-license)
+- [Tech Stack](#-tech-stack)
+- [Project Highlights](#-project-highlights)
+- [Projects](#-projects)
+- [Contact](#-contact)
+
+---
+
+## 👨🏻‍💻 Profile
+
+| 항목 | 내용 |
+|:---|:---|
+| Name | 이상운 (Sangwoon Lee) |
+| Position | UI Developer / Frontend Developer |
+| Main Field | Web / Mobile / Admin |
+| Experience | Web Publishing & Frontend Development |
+| GitHub | [un0714](https://github.com/un0714) |
+
+---
+
+## 💼 Experience
+
+| Company | Period | Department |
+|:---|:---|:---|
+| 더솔트 | 2021.10 ~ 2022.04 | 개발팀 |
+| 프리아이브 | 2022.12 ~ 2023.10 | 프론트엔드팀 |
+| 애드캡슐소프트 | 2024.04 ~ | 프론트엔드팀 |
+
+### 주요 업무
+
+- 웹사이트 및 모바일 서비스 UI 구축
+- 관리자 페이지 및 업무 시스템 UI 개발
+- HTML, CSS, JavaScript 기반 웹 퍼블리싱
+- React, Vue 기반 프론트엔드 개발
+- Next.js, TypeScript 기반 웹/앱 UI 개발
+- Tailwind CSS 및 UI 컴포넌트 라이브러리 활용
+- 반응형 웹 및 모바일 화면 구현
+- 공통 UI 컴포넌트 및 인터랙션 구현
+- 기존 서비스 유지보수 및 UI 개선
+
+---
+
+## 🎓 Education
+
+| 구분 | 기간 | 내용 |
+|:---|:---|:---|
+| 수원여자대학교 | 2015.02 ~ 2017.03 | 모바일미디어과 졸업 |
+| 일본 워킹홀리데이 | 2019.03 ~ 2020.03 | 일본 도쿄 현지 근무 및 문화 경험 |
+| 강남 그린컴퓨터아카데미 | 2020.09 ~ 2020.12 | UI/UX 디자인 및 웹 퍼블리싱 교육 수료 |
+
+### Overseas Experience
+
+**Japan Working Holiday 🇯🇵**
+
+- 일본 도쿄 현지 쇼핑몰 사무직 근무
+- 현지 개발자들과의 교류를 통해 웹·앱 개발 분야에 관심 확대
+- 귀국 후 웹 퍼블리싱 전문 교육 이수 및 관련 분야 진로 확장
+
+---
+
+## 🏅 License
+
+| 자격증명 | 취득일 | 시행사 |
+|:---|:---|:---|
+| ACA Photoshop | 2020.12 | Adobe |
+| 웹디자인기능사 | 2021.04 | 한국산업인력공단 |
+
+---
+
+## 🛠 Tech Stack
+
+### Frontend Development
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
+![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vue.js&logoColor=white)
+
+### Styling
+
+![SCSS](https://img.shields.io/badge/SCSS-CC6699?style=flat-square&logo=sass&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Styled Components](https://img.shields.io/badge/Styled_Components-DB7C85?style=flat-square&logo=styled-components&logoColor=white)
+
+### UI Framework & Components
+
+![Material UI](https://img.shields.io/badge/Material_UI-007FFF?style=flat-square&logo=mui&logoColor=white)
+![shadcn/ui](https://img.shields.io/badge/shadcn%2Fui-000000?style=flat-square&logo=shadcnui&logoColor=white)
+![Radix UI](https://img.shields.io/badge/Radix_UI-161618?style=flat-square&logo=radixui&logoColor=white)
+
+### Development Tools
+
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![Storybook](https://img.shields.io/badge/Storybook-FF4785?style=flat-square&logo=storybook&logoColor=white)
+
+### Design Tools
+
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
+![Photoshop](https://img.shields.io/badge/Photoshop-31A8FF?style=flat-square&logo=adobephotoshop&logoColor=white)
+
+---
+
+## 🚀 Project Highlights
+
+다양한 산업 분야의 웹 및 모바일 서비스 구축 경험을 보유하고 있습니다.
+
+| 분야 | 주요 프로젝트 |
+|:---|:---|
+| Healthcare | 삼성서울병원 웹/앱 리뉴얼, 식사 앱 개편 |
+| Finance | 우리카드 외국인 카드 프로세스, 하나카드 무빙 |
+| Commerce | 스타벅스 SR 리프레쉬, CDP 챌린지 |
+| AI / Security | 에스원 SVMS |
+| Admin System | 카카오브레인, 롯데렌탈 |
+| Public / Media | 아리랑 국제방송 |
+
+---
+
+## 📂 Projects
+
+실무 프로젝트의 상세 내용과 구현 이미지는 아래 저장소에서 확인할 수 있습니다.
+
+👉 **[View All Projects](https://github.com/un0714/Dev-Docs/tree/main/Projects)**
+
+- 프로젝트별 담당 업무 및 기여도
+- 사용 기술 및 개발 환경
+- 주요 구현 화면
+- 프로젝트별 작업 내역
+
+---
+
+## 📫 Contact
+
+프로젝트 및 협업 관련 문의는 아래 연락처를 통해 가능합니다.
+
+- **Email:** jan5016@naver.com
+- **GitHub:** [github.com/un0714](https://github.com/un0714)
 
 ![footer](https://capsule-render.vercel.app/api?section=footer&type=waving&color=0:8871e5,100:b678c4)
-
-<br/>
-<br/>
-
-***
-
-<br/>
-
-##### 참고 사이트
-> [git profile 꾸미기1](https://newwisdom.tistory.com/12) | [git profile 꾸미기2](https://velog.io/@woo0_hooo/Github-github-profile-%EA%B0%84%EC%A7%80%EB%82%98%EA%B2%8C-%EA%BE%B8%EB%AF%B8%EA%B8%B0) <br/>
-> [capsule-render](https://github.com/kyechan99/capsule-render/blob/master/docs/README_kr.md) <br/>
-> [shields](https://shields.io/) | [simpleicons](https://simpleicons.org/)
-
-
