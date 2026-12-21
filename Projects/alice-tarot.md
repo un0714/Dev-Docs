@@ -27,7 +27,7 @@
 
 ## **🔗 링크**
 
-**링크:** [앨리스타로](https://alicetarot.netlify.com) (현재 서비스 종료)
+**링크:** [앨리스타로](https://elicetarot.netlify.app/) (현재 서비스 종료)
 
 <br />
 
