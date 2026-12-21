@@ -30,7 +30,7 @@
 
 **링크:** [라운드 페스티벌](https://roundfestival.net) (리뉴얼 이전 페이지)
 
-**링크:** [라운드 페스티벌](https://roundfestival.netlify.com)
+**링크:** [라운드 페스티벌](https://round-festival.netlify.app/)
 
 <br />
 
