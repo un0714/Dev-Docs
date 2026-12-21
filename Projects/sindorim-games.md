@@ -28,7 +28,7 @@
 
 ## **🔗 링크**
 
-**링크:** [신도림 게임즈](https://sindorim.netlify.com) (현재 서비스 종료)
+**링크:** [신도림 게임즈]([https://sindorim.netlify.com](https://incandescent-longma-4018e5.netlify.app) (현재 서비스 종료)
 
 <br />
 
