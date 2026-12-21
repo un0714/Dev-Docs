@@ -24,6 +24,6 @@
 
 **링크:** [하나카드 무빙 카드상세](https://m.hanacard.co.kr/MKCDCM1000M.web?CD_PD_SEQ=19160) 
 <br />
-**링크:** [하나카드 무빙 메인기능](https://hana-moving.netlify.app/html/mymass_mode.html)
+**링크:** [하나카드 무빙 메인기능](https://hana-moving.netlify.app/)
 
 <br />
